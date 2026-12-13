@@ -1,0 +1,41 @@
+VUON TIN HOC - LOP 3, 4, 5
+=========================
+
+1) MO WEB TREN MAY TINH
+- Giai nen goi ZIP.
+- Bam dup vao index.html (nen dung Chrome hoac Edge).
+- Chon lop 3, 4, 5 de luyen tap, kham pha va thuc hanh.
+- Co the dung khong co Internet sau khi giai nen.
+
+2) SUA CAU HOI / DAP AN
+- Trong web, bam nut "Giao vien" o goc tren.
+- Chon lop, chon cau va sua noi dung.
+- Bam "Luu cau nay".
+- Bam "Tai data.js da sua" de tai tep ve may.
+- DUNG TEP data.js vua tai thay cho tep data.js cu trong thu muc web.
+- Mo lai index.html de kiem tra.
+
+LUU Y: Sua trong trinh duyet chi tac dong tren may hien tai. Muon moi hoc sinh
+nhin thay thay doi, PHAI thay tep data.js cua website va xuat ban lai.
+Giao dien "Giao vien" khong co mat khau; KHONG dung no de sua truc tiep tren
+website cong khai. Nen chinh sua o ban tren may cua co roi tai tep data.js moi len.
+
+3) TAO LINK ONLINE MIEN PHI (GITHUB PAGES)
+- Dang nhap github.com, tao repository moi (Public), vi du vuon-tin-hoc.
+- Tai len cac tep index.html, style.css, app.js, data.js va thu muc assets/.
+- Vao Settings > Pages > Build and deployment > Deploy from a branch.
+- Chon main, /(root), Save.
+- Link co dang https://TEN-TAI-KHOAN.github.io/vuon-tin-hoc/
+- Khi sua cau hoi: thay tep data.js moi trong repository, cho website cap nhat.
+- Giao dien hoc sinh luu tien do trong trinh duyet, KHONG gui diem ve giao vien.
+- Neu hoc sinh dung chung may va cung lop, nen reset bai truoc khi lam.
+
+4) LUON GIU NGUYEN CAC TEP
+- index.html: giao dien
+- style.css: mau sac, nen va bo cuc
+- app.js: logic lam bai, cham diem, giao dien sua noi dung
+- data.js: 45 cau hoi + dap an (tep co sua)
+- assets/: hinh mau tu de cuong
+
+PHAM VI: 15 cau/ khoi, theo de cuong PDF co gui. Cau tu luan tu doi chieu
+voi dap an goi y, khong tu dong cham. Cau 12 lop 5 gom 10 o chon tu tha xuong.
